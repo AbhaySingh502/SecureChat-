@@ -1,0 +1,18 @@
+# Note: This is primarily a Node.js project. 
+# Dependencies are managed via `package.json` and installed using `npm install`.
+# However, here is a conceptual list of the main requirements for this project:
+
+# Backend Requirements
+express>=5.1.0
+socket.io>=4.8.1
+
+# Frontend Requirements
+react>=19.1.1
+react-dom>=19.1.1
+tailwindcss>=4.1.13
+lucide-react>=1.8.0
+socket.io-client>=4.8.1
+crypto-js>=4.2.0
+
+# Build Tools
+vite>=7.1.6
